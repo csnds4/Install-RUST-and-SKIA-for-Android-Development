@@ -1,4 +1,4 @@
-# Install Rust and Skia for Android Development (Windows)
+# Install Rust and Slint for Android Development (Windows)
 
 Batch scripts that set up **Rust + Android + Slint** on Windows 10/11 and build a sample app
 (a Windows `.exe` and an Android `.apk`). Rust, Cargo and the sample projects are installed on
