@@ -1,1 +1,0 @@
-Rust_Android_Setup_ALL.bat
