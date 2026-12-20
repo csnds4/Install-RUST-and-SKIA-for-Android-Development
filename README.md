@@ -119,7 +119,7 @@ each project's `target` folder. Do not delete the crate cache if you want offlin
 - **"Could not connect to server" for crates.io** - a firewall or VPN is blocking cargo.
   Allow `cargo.exe` (port 443) or the two hosts above, or copy `.cargo\registry` from another PC and build offline.
 - **"Run 00 first" / config not found** - run the step from the same folder as `rust_setup_config.ps1`
-  (a backup copy is kept in `%LOCALAPPDATA%\RustSetup`).
+
 - **"Not enough space on the disk"** - free space on the chosen drive and run the failed step again.
 - The scripts change your **user environment variables and PATH**. Read them before running;
   the old PATH is saved to `user_path_backup.txt`.
